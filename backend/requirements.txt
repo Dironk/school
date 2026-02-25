@@ -1,0 +1,5 @@
+flask==2.3.3
+flask-cors==4.0.0
+pyjwt==2.8.0
+bcrypt==4.0.1
+sqlite3  # Python内置，无需安装
